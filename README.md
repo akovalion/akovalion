@@ -14,7 +14,9 @@ QA Automation Engineer. I build test automation from scratch, and I make sure ne
 ![Zephyr Scale](https://img.shields.io/badge/Zephyr_Scale-555555?style=flat)
 ![Splunk](https://img.shields.io/badge/Splunk-555555?style=flat)
 
-**Now:** sole QA engineer on a 13-person product team shipping the customer-facing services of a major Russian insurer. I built the Playwright + TypeScript automation from scratch: 300 tests, a 200+ case regression that runs in 15 minutes before every release, and a smoke suite that runs in CI after every deploy in under 5 minutes instead of ~40-50 minutes by hand. Each release goes out with my go/no-go recommendation.
+**Now:** QA engineer on a newly formed QA team at a major Russian tech company (details under NDA).
+
+**Previous role:** sole QA engineer on a 13-person product team shipping the customer-facing services of a major Russian insurer. I built the Playwright + TypeScript automation from scratch: 300 tests, a 200+ case regression that ran in 15 minutes before every release, and a smoke suite that ran in CI after every deploy in under 5 minutes instead of ~40-50 minutes by hand. Each release went out with my go/no-go recommendation.
 
 ### What I build
 
